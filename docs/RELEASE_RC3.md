@@ -1,4 +1,18 @@
-﻿## LUMORA v0.9.8 RC3 for Windows
+<!-- LUMORA-DOWNLOAD-START -->
+<div align="center">
+
+[![Download LUMORA](https://img.shields.io/badge/DOWNLOAD_LUMORA-WINDOWS-8B5CF6?style=for-the-badge&logo=windows)](https://github.com/mashi-saini/LUMORA/releases/download/v0.9.8-rc3/LUMORA_Portable_v0.9.8_RC3.zip)
+
+**Free | Windows 10/11 | 64-bit | 52.26 MiB**
+
+[Download ZIP directly](https://github.com/mashi-saini/LUMORA/releases/download/v0.9.8-rc3/LUMORA_Portable_v0.9.8_RC3.zip)
+
+No account, installer or Python required.
+
+</div>
+<!-- LUMORA-DOWNLOAD-END -->
+
+## LUMORA v0.9.8 RC3 for Windows
 
 **Download `LUMORA_Portable_v0.9.8_RC3.zip` (52.26 MiB)** from the RC3 **Assets** section on [GitHub Releases](https://github.com/mashi-saini/LUMORA/releases). This is the only file needed to run LUMORA on 64-bit Windows 10 or 11. Python is included.
 

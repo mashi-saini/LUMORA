@@ -1,3 +1,17 @@
+<!-- LUMORA-DOWNLOAD-START -->
+<div align="center">
+
+[![Download LUMORA](https://img.shields.io/badge/DOWNLOAD_LUMORA-WINDOWS-8B5CF6?style=for-the-badge&logo=windows)](https://github.com/mashi-saini/LUMORA/releases/download/v0.9.8-rc3/LUMORA_Portable_v0.9.8_RC3.zip)
+
+**Free | Windows 10/11 | 64-bit | 52.26 MiB**
+
+[Download ZIP directly](https://github.com/mashi-saini/LUMORA/releases/download/v0.9.8-rc3/LUMORA_Portable_v0.9.8_RC3.zip)
+
+No account, installer or Python required.
+
+</div>
+<!-- LUMORA-DOWNLOAD-END -->
+
 <div align="center">
 
 <img src="assets/branding/hero-banner.jpg" width="100%" alt="LUMORA">
@@ -12,8 +26,6 @@ An immersive Windows desktop music experience.
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4)
 ![Price](https://img.shields.io/badge/price-Free-success)
 ![Status](https://img.shields.io/badge/status-Beta-orange)
-
-[![Download LUMORA](https://img.shields.io/badge/Download-LUMORA-8B5CF6?style=for-the-badge&logo=windows)](https://github.com/mashi-saini/LUMORA/releases/download/v0.9.8-rc3/LUMORA_Portable_v0.9.8_RC3.zip)
 
 [**Install LUMORA on Windows**](docs/INSTALLATION.md) · [Check your download](SHA256SUMS.txt) · [Report a bug](https://github.com/mashi-saini/LUMORA/issues)
 
