@@ -1,0 +1,40 @@
+﻿LUMORA — Proprietary Freeware License
+
+Copyright (c) 2026 Mashi Saini.
+All rights reserved.
+
+PERMITTED USE
+
+LUMORA is provided free of charge for personal,
+non-commercial use.
+
+RESTRICTIONS
+
+Unless expressly permitted by applicable law or
+authorized in writing by the copyright holder,
+users may not:
+
+- Modify or reverse-engineer the application.
+- Redistribute or repackage the application.
+- Sell or commercially exploit the application.
+- Remove copyright or branding notices.
+
+OWNERSHIP
+
+LUMORA remains the intellectual property of its
+copyright holder. No ownership rights are transferred.
+
+THIRD-PARTY COMPONENTS
+
+Third-party components remain subject to their
+respective licenses.
+
+DISCLAIMER
+
+The software is provided "AS IS", without warranty
+of any kind, to the extent permitted by applicable law.
+
+LUMORA is currently beta software and may contain bugs.
+
+Official distribution:
+https://github.com/mashi-saini/LUMORA
