@@ -1,6 +1,6 @@
 ﻿<div align="center">
 
-<img src="assets/lumora.png" width="130" alt="LUMORA">
+<img src="assets/branding/hero-banner.jpg" width="100%" alt="LUMORA">
 
 # LUMORA
 
@@ -24,6 +24,22 @@ An immersive Windows desktop music experience.
 Transform your everyday music listening into an immersive
 experience with synchronized lyrics, adaptive colours,
 dynamic lighting and real-time audio visualization.
+
+## Experience LUMORA
+
+### Crystal Interface
+
+<img src="assets/screenshots/player.png" width="100%" alt="LUMORA Crystal Interface">
+
+### Startrail — Music written in the stars
+
+<img src="assets/screenshots/startrail.png" width="100%" alt="Startrail Desktop Lyrics">
+
+### Make it yours
+
+| Adaptive Ambient Lighting | Lyrics Customization |
+| :---: | :---: |
+| ![Ambient](assets/screenshots/ambient.png) | ![Lyrics](assets/screenshots/lyrics.png) |
 
 ## Features
 
@@ -100,3 +116,4 @@ Made for people who feel their music.
 Copyright 2026 Mashi Saini. All rights reserved.
 
 </div>
+
