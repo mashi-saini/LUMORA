@@ -117,3 +117,10 @@ Copyright 2026 Mashi Saini. All rights reserved.
 
 </div>
 
+
+## Third-Party Acknowledgements
+
+This project uses the universal romanizer software
+'uroman' written by Ulf Hermjakob, USC Information
+Sciences Institute (2015-2020).
+
