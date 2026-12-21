@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 <img src="assets/branding/hero-banner.jpg" width="100%" alt="LUMORA">
 
@@ -13,7 +13,9 @@ An immersive Windows desktop music experience.
 ![Price](https://img.shields.io/badge/price-Free-success)
 ![Status](https://img.shields.io/badge/status-Beta-orange)
 
-[**Install LUMORA on Windows**](docs/INSTALLATION.md) · [Check your download](SHA256SUMS.txt) · [Report a bug](https://github.com/mashi-saini/LUMORA/issues)
+[![Download LUMORA](https://img.shields.io/badge/Download-LUMORA-8B5CF6?style=for-the-badge&logo=windows)](https://github.com/mashi-saini/LUMORA/releases/tag/v0.9.8-rc2)
+
+[**Install LUMORA on Windows**](docs/INSTALLATION.md) Â· [Check your download](SHA256SUMS.txt) Â· [Report a bug](https://github.com/mashi-saini/LUMORA/issues)
 
 </div>
 
@@ -31,7 +33,7 @@ dynamic lighting and real-time audio visualization.
 
 <img src="assets/screenshots/player.png" width="100%" alt="LUMORA Crystal Interface">
 
-### Startrail — Music written in the stars
+### Startrail â€” Music written in the stars
 
 <img src="assets/screenshots/startrail.png" width="100%" alt="Startrail Desktop Lyrics">
 
@@ -119,3 +121,4 @@ Made for people who feel their music.
 Copyright 2026 Mashi Saini. All rights reserved.
 
 </div>
+
