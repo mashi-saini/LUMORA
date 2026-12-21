@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 <img src="assets/branding/hero-banner.jpg" width="100%" alt="LUMORA">
 
@@ -13,7 +13,7 @@ An immersive Windows desktop music experience.
 ![Price](https://img.shields.io/badge/price-Free-success)
 ![Status](https://img.shields.io/badge/status-Beta-orange)
 
-[![Download LUMORA](https://img.shields.io/badge/DOWNLOAD-LUMORA-8B5CF6?style=for-the-badge)](https://github.com/mashi-saini/LUMORA/releases/download/v0.9.8/LUMORA_Portable_v0.9.8.zip)
+[**Install LUMORA on Windows**](docs/INSTALLATION.md) · [Check your download](SHA256SUMS.txt) · [Report a bug](https://github.com/mashi-saini/LUMORA/issues)
 
 </div>
 
@@ -58,12 +58,9 @@ dynamic lighting and real-time audio visualization.
 
 ## Download and Installation
 
-1. Download LUMORA from GitHub Releases.
-2. Extract the ZIP file.
-3. Launch LUMORA.exe.
-4. Play your favourite music.
+The v0.9.8 RC2 build is in private testing. If you have the test ZIP, choose **Extract All** and open `LUMORA.exe` from the extracted folder. Keep `_internal` beside it. Python is included.
 
-No Python installation required.
+See the [installation guide](docs/INSTALLATION.md) for the exact filename and verification steps.
 
 ## Compatibility
 
@@ -96,7 +93,7 @@ No Python installation required.
 
 ## Availability
 
-LUMORA is free to use and is currently in beta.
+LUMORA is free for [personal, non-commercial use](LICENSE.txt) and is currently in beta.
 Its source code is not publicly distributed.
 
 ## Developer
@@ -107,6 +104,12 @@ Computer Science and Engineering (AI & ML) student.
 
 [GitHub Profile](https://github.com/mashi-saini)
 
+## Third-party acknowledgements
+
+This project uses the universal romanizer software 'uroman' written by Ulf Hermjakob, USC Information Sciences Institute (2015-2020).
+
+LUMORA uses Qt, PySide6 and Shiboken6 under the GNU LGPL v3. See the [source downloads and library replacement guide](THIRD_PARTY_SOURCES.md), [native components](NATIVE_DEPENDENCIES.md) and [package notices](THIRD_PARTY_NOTICES.txt).
+
 ---
 
 <div align="center">
@@ -116,11 +119,3 @@ Made for people who feel their music.
 Copyright 2026 Mashi Saini. All rights reserved.
 
 </div>
-
-
-## Third-Party Acknowledgements
-
-This project uses the universal romanizer software
-'uroman' written by Ulf Hermjakob, USC Information
-Sciences Institute (2015-2020).
-
