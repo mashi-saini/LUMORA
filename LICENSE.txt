@@ -38,3 +38,20 @@ LUMORA is currently beta software and may contain bugs.
 
 Official distribution:
 https://github.com/mashi-saini/LUMORA
+
+THIRD-PARTY LICENSE EXCEPTIONS
+
+The restrictions in this license apply to LUMORA's
+proprietary components only.
+
+Nothing in this license restricts rights granted
+under applicable third-party software licenses.
+
+Users may replace or modify LGPL-covered libraries
+and reverse-engineer the combined application to
+the extent necessary to debug such modifications,
+as permitted by the applicable LGPL license.
+
+Third-party components remain governed by their
+respective license terms.
+
