@@ -13,7 +13,7 @@ An immersive Windows desktop music experience.
 ![Price](https://img.shields.io/badge/price-Free-success)
 ![Status](https://img.shields.io/badge/status-Beta-orange)
 
-[![Download LUMORA](https://img.shields.io/badge/Download-LUMORA-8B5CF6?style=for-the-badge&logo=windows)](https://github.com/mashi-saini/LUMORA/releases/tag/v0.9.8-rc2)
+[![Download LUMORA](https://img.shields.io/badge/Download-LUMORA-8B5CF6?style=for-the-badge&logo=windows)](https://github.com/mashi-saini/LUMORA/releases/tag/v0.9.8-rc3)
 
 [**Install LUMORA on Windows**](docs/INSTALLATION.md) Â· [Check your download](SHA256SUMS.txt) Â· [Report a bug](https://github.com/mashi-saini/LUMORA/issues)
 
@@ -60,9 +60,9 @@ dynamic lighting and real-time audio visualization.
 
 ## Download and Installation
 
-The v0.9.8 RC2 build is in private testing. If you have the test ZIP, choose **Extract All** and open `LUMORA.exe` from the extracted folder. Keep `_internal` beside it. Python is included.
+The v0.9.8 RC3 build is in private testing. If you have the test ZIP, choose **Extract All** and open `LUMORA.exe` from the extracted folder. Keep `_internal` beside it. Python is included.
 
-The [RC2 release notes](docs/RELEASE_RC2.md) list all seven downloads and their checksums. You only need `LUMORA_Portable_v0.9.8_RC2.zip` to run the app.
+The [RC3 release notes](docs/RELEASE_RC3.md) list all seven downloads and their checksums. You only need `LUMORA_Portable_v0.9.8_RC3.zip` to run the app.
 
 ## Compatibility
 
@@ -121,4 +121,5 @@ Made for people who feel their music.
 Copyright 2026 Mashi Saini. All rights reserved.
 
 </div>
+
 

@@ -1,6 +1,6 @@
-## LUMORA v0.9.8 RC2 for Windows
+﻿## LUMORA v0.9.8 RC3 for Windows
 
-**Download `LUMORA_Portable_v0.9.8_RC2.zip` (52.25 MiB)** from the RC2 **Assets** section on [GitHub Releases](https://github.com/mashi-saini/LUMORA/releases). This is the only file needed to run LUMORA on 64-bit Windows 10 or 11. Python is included.
+**Download `LUMORA_Portable_v0.9.8_RC3.zip` (52.26 MiB)** from the RC3 **Assets** section on [GitHub Releases](https://github.com/mashi-saini/LUMORA/releases). This is the only file needed to run LUMORA on 64-bit Windows 10 or 11. Python is included.
 
 ### Get started
 
@@ -16,10 +16,10 @@ This release candidate includes synchronized multilingual lyrics, pronunciation 
 The app is unsigned. To check the ZIP, open PowerShell in the download folder and run the following command.
 
 ```powershell
-(Get-FileHash -LiteralPath '.\LUMORA_Portable_v0.9.8_RC2.zip' -Algorithm SHA256).Hash
+(Get-FileHash -LiteralPath '.\LUMORA_Portable_v0.9.8_RC3.zip' -Algorithm SHA256).Hash
 ```
 
-Compare the result with `SHA256SUMS_RC2.txt` or the list below. Letter case does not matter. If the values differ, stop and download a fresh copy.
+Compare the result with `SHA256SUMS_RC3.txt` or the list below. Letter case does not matter. If the values differ, stop and download a fresh copy.
 
 ### Third-party software
 
@@ -38,8 +38,8 @@ This project uses the universal romanizer software 'uroman' written by Ulf Hermj
 <summary>SHA-256 checksums for all seven release files</summary>
 
 ```text
-af67e12c574e343b8847fad2200f2cc0aa7e475ba08adcbd24257118f46a854c  LUMORA_Portable_v0.9.8_RC2.zip
-18e9d53ac8c8676372a4671ec360eb32c271f4ca00793e06e13837de8addaa86  SHA256SUMS_RC2.txt
+e8b7024d816a4c3149ab7dc374e77c8543a4e9ea226df03a07272d2b5fa8bbd8  LUMORA_Portable_v0.9.8_RC3.zip
+18e9d53ac8c8676372a4671ec360eb32c271f4ca00793e06e13837de8addaa86  SHA256SUMS_RC3.txt
 a95f54f500a998f72a9a126d8d34293ed894f5d1f15543e581a31b6d7c604e0a  LUMORA_RC2_ThirdParty_Notices.zip
 cedb7a6dd4aec5d1c9d03df46028a523c9a274869528a6f3041667f47d14966f  qt-everywhere-src-6.12.1.tar.xz
 0aa1cc6fccad1a3d326c01a793597d2c7cc9c81a9da2c2dd37e5d0bab04f2300  pyside-setup-everywhere-src-6.12.1.tar.xz
@@ -50,3 +50,4 @@ af1cb240a8133f105aa52684a3a3258339d7f2fd0bd4e2812698ff5cf5588c4e  certifi-2026.1
 </details>
 
 [Report a problem](https://github.com/mashi-saini/LUMORA/issues/new?template=bug_report.md)
+
