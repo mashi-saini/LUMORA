@@ -60,7 +60,7 @@ dynamic lighting and real-time audio visualization.
 
 The v0.9.8 RC2 build is in private testing. If you have the test ZIP, choose **Extract All** and open `LUMORA.exe` from the extracted folder. Keep `_internal` beside it. Python is included.
 
-See the [installation guide](docs/INSTALLATION.md) for the exact filename and verification steps.
+The [RC2 release notes](docs/RELEASE_RC2.md) list all seven downloads and their checksums. You only need `LUMORA_Portable_v0.9.8_RC2.zip` to run the app.
 
 ## Compatibility
 
